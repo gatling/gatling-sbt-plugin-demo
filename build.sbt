@@ -13,4 +13,4 @@ lazy val gatlingSbtPluginDemo = rootProject
       "io.gatling"            % "gatling-test-framework"    % gatlingVersion % "test")
   )
 
-// Enterprise Cloud (https://cloud.gatling.io/) configuration reference: https://docs.gatling.io/reference/integrations/build-tools/sbt-plugin/#running-your-simulations-on-gatling-enterprise-cloud
+// Enterprise Cloud (https://cloud.gatling.io/) configuration reference: https://docs.gatling.io/integrations/build-tools/sbt-plugin/#running-your-simulations-on-gatling-enterprise
