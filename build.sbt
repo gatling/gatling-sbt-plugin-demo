@@ -1,4 +1,4 @@
-val gatlingVersion = "3.16.1"
+val gatlingVersion = "3.17.0"
 
 lazy val gatlingSbtPluginDemo = rootProject
   .enablePlugins(GatlingPlugin)

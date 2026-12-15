@@ -21,13 +21,12 @@ class BasicSimulation extends Simulation {
   private val scenario1 = scenario("Scenario 1")
     .exec(http("Session").get("/session"))
 
-  // Define assertions
-  // Reference: https://docs.gatling.io/concepts/assertions/
-  private val assertion = global.failedRequests.count.lt(1)
+  // Define SLOs
+  private val noErrors = slo.requests.errorCount.is(0)
 
   // Define injection profile and execute the test
   // Reference: https://docs.gatling.io/concepts/injection/
   setUp(
     scenario1.inject(atOnceUsers(vu))
-  ).assertions(assertion).protocols(httpProtocol)
+  ).slos(noErrors).protocols(httpProtocol)
 }
